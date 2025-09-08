@@ -1,0 +1,8 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+pnpm run format
+
+# 必须加，否则仓库的代码没有格式化
+# Prettier 格式化的是工作区文件，但 Git 提交的是暂存区内容
+git add -u
