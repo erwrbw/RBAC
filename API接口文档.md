@@ -1562,7 +1562,7 @@ POST
 |grade    	           |N       	|string   |年级
 |education    	       |N       	|string   |学历
 |direction    	       |Y       	|string   |学习方向
-|id_number    	       |N       	|string   |身份号码
+|id_number    	       |N       	|string   |身份证号码
 |phone    	           |Y       	|string   |电话号码
 |parent    	           |N       	|string   |家长姓名
 |parent_phone    	   |N       	|string   |家长联系电话
@@ -1586,7 +1586,7 @@ POST
     "name": "测试200",
     "gender": "0",
     "school": "佳木斯大学",
-    "major": " 算机科学与技术",
+    "major": " 计算机科学与技术",
     "grade": "3",
     "education": "2",
     "direction": "1",
@@ -1703,7 +1703,7 @@ POST
 |grade    	           |N       	|string   |年级
 |education    	       |N       	|string   |学历
 |direction    	       |N       	|string   |学习方向
-|id_number    	       |N       	|string   |身份号码
+|id_number    	       |N       	|string   |身份证号码
 |phone    	           |N       	|string   |电话号码
 |parent    	           |N       	|string   |家长姓名
 |parent_phone    	   |N       	|string   |家长联系电话
@@ -1871,7 +1871,7 @@ POST
         "name": "刘禹男",
         "gender": "0",
         "school": "佳木斯大学",
-        "major": " 算机科学与技术",
+        "major": " 计算机科学与技术",
         "grade": "3",
         "education": "2",
         "direction": "1",
@@ -1879,7 +1879,7 @@ POST
         "phone": "13212345678",
         "parent": " 家长",
         "parent_phone": "13312345678",
-        "address": " 龙江省佳木斯市",
+        "address": " 黑龙江省佳木斯市",
         "qq": "1234",
         "class": "b0333",
         "admission_date": "2020-04-09",
@@ -1921,7 +1921,7 @@ POST
         "name": "测试2",
         "gender": "0",
         "school": "佳木斯大学",
-        "major": " 算机科学与技术",
+        "major": " 计算机科学与技术",
         "grade": "3",
         "education": "2",
         "direction": "1",
@@ -1929,7 +1929,7 @@ POST
         "phone": "13212345678",
         "parent": " 家长",
         "parent_phone": "13312345678",
-        "address": " 龙江省佳木斯市",
+        "address": " 黑龙江省佳木斯市",
         "qq": "1234",
         "class": "b0333",
         "admission_date": "2020-01-09",
@@ -1946,7 +1946,7 @@ POST
         "name": "测试3",
         "gender": "0",
         "school": "佳木斯大学",
-        "major": " 算机科学与技术",
+        "major": " 计算机科学与技术",
         "grade": "3",
         "education": "2",
         "direction": "1",
@@ -1954,7 +1954,7 @@ POST
         "phone": "13212345678",
         "parent": " 家长",
         "parent_phone": "13312345678",
-        "address": " 龙江省佳木斯市",
+        "address": " 黑龙江省佳木斯市",
         "qq": "1234",
         "class": "b0333",
         "admission_date": "2020-01-09",
@@ -1971,7 +1971,7 @@ POST
         "name": "测试4",
         "gender": "0",
         "school": "佳木斯大学",
-        "major": " 算机科学与技术",
+        "major": " 计算机科学与技术",
         "grade": "3",
         "education": "2",
         "direction": "1",
@@ -1979,7 +1979,7 @@ POST
         "phone": "13212345678",
         "parent": " 家长",
         "parent_phone": "13312345678",
-        "address": " 龙江省佳木斯市",
+        "address": " 黑龙江省佳木斯市",
         "qq": "1234",
         "class": "b0333",
         "admission_date": "2020-01-09",
@@ -1996,7 +1996,7 @@ POST
         "name": "测试5",
         "gender": "0",
         "school": "佳木斯大学",
-        "major": " 算机科学与技术",
+        "major": " 计算机科学与技术",
         "grade": "3",
         "education": "2",
         "direction": "1",
@@ -2004,7 +2004,7 @@ POST
         "phone": "13212345678",
         "parent": " 家长",
         "parent_phone": "13312345678",
-        "address": " 龙江省佳木斯市",
+        "address": " 黑龙江省佳木斯市",
         "qq": "1234",
         "class": "b0333",
         "admission_date": "2020-01-09",
@@ -2021,7 +2021,7 @@ POST
         "name": "测试6",
         "gender": "0",
         "school": "佳木斯大学",
-        "major": " 算机科学与技术",
+        "major": " 计算机科学与技术",
         "grade": "3",
         "education": "2",
         "direction": "1",
@@ -2029,7 +2029,7 @@ POST
         "phone": "13212345678",
         "parent": " 家长",
         "parent_phone": "13312345678",
-        "address": " 龙江省佳木斯市",
+        "address": " 黑龙江省佳木斯市",
         "qq": "1234",
         "class": "b0333",
         "admission_date": "2020-02-09",
