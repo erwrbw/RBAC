@@ -9,7 +9,7 @@
 通过 pnpm run lint:eslint 检测语法
 如果出现不规范，通过 pnpm run lint:eslint-fix 修改
 
-(3)prettler配置 (格式化工具)
+(3)prettier配置 (格式化工具)
 
 pnpm run format 格式化所有代码
 
@@ -43,9 +43,9 @@ mock 数据是指在开发和测试过程中，使用虚拟的或伪造的数据
 
 采用 history 模式
 组件懒加载 component: () => import("@/views/404/index.vue")
-通配符路由 path: '/:pathMatch(._)_'
+通配符路由 path: '/:pathMatch(.*)*'
 
-4、系统登陆管理
+4、系统登录管理
 
 找Form表单，布局，相关内容(校验规则，表单数据等)
 
@@ -101,7 +101,7 @@ Menu菜单
 动态展示菜单项 (抽离菜单基本信息/config/menuConfig.ts , 递归展示菜单项)
 
 在vue3里面，v-if 的优先级比 v-for要高，如果同时使用 v-if 所使用的值是 v-for遍历出来的值，会报错
-嵌套一层 template 模版， 先 v-for 遍历，再 v-if 判断
+嵌套一层 template 模板， 先 v-for 遍历，再 v-if 判断
 
 递归方法重点
 
@@ -136,14 +136,14 @@ default-openeds="['/students']" 静态绑定会将 ['/students'] 作为字符串
 
 8、退出登录和修改密码
 
-我使用表单修改密码，假如我点击修改密码弹出弹窗，输入一半后不想改了，点击取消退出后，在点击修改密码，弹窗内容还在，如何解决
+我使用表单修改密码，假如我点击修改密码弹出弹窗，输入一半后不想改了，点击取消退出后，再点击修改密码，弹窗内容还在，如何解决
 使用 resetField 重置表单,并且使用 nextTick 包裹
 
 nextTick 的典型场景：当有动态渲染的元素（如通过 v-if 或 v-show 控制的弹窗或表单）时，确保相关 DOM 已经被完全渲染再执行一些操作，比如表单重置或焦点设置。
 
 权限校验
 当用户未登录时，不让访问非登录页面，应该回到登录页面进行登录，如果已登录，再访问登录页面则直接进入首页
-采用 Vue Router 中的路由前置钩子函数（beforeEach），在前置中根据路由地址校验是否此路由是否允许访问。
+采用 Vue Router 中的路由前置钩子函数（beforeEach），在前置中根据路由地址校验此路由是否允许访问。
 
 没有传递 pinia 参数，导致报错
 const useStore = useUserStore(pinia)
@@ -160,7 +160,7 @@ const useStore = useUserStore(pinia)
 
 打开权限弹窗应该有点击行的名字而不是空着重写
 父组件传递 currentRow 当前行数据即可
-子组件接受 const props = defineProps(['role'])
+子组件接收 const props = defineProps(['role'])
 updateRole = reactive({ ...props.role }) 注意这里不是只传 name，而是整个对象 props.role
 
 这里面父子组件传值使用 ref
